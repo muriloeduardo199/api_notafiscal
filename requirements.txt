@@ -1,0 +1,11 @@
+pynfe
+cryptography
+lxml
+requests
+signxml
+pyopenssl
+fastapi
+uvicorn
+python-dotenv
+python-multipart
+
